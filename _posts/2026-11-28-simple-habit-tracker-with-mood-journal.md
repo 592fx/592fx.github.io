@@ -15,6 +15,11 @@ keywords: "simple habit tracker for iPhone, habit and mood journal, daily habit 
 
 ![HabitPulse app icon](/assets/img/habitpulse.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/habitpulse-1.jpg" alt="HabitPulse app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">HabitPulse app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/habitpulse-2.jpg" alt="Another HabitPulse app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of HabitPulse</figcaption></figure>
+</div>
+
 ## Start with one habit you can actually repeat
 
 Choose a small action—such as reading for ten minutes or taking a short walk—and add it as a daily or custom weekly habit. You can set an optional reminder, then mark it complete from your daily list. HabitPulse keeps a completion history and streaks, making progress visible without requiring a complex plan.

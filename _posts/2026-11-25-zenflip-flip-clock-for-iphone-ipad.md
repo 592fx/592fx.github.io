@@ -21,6 +21,11 @@ keywords: "ZenFlip, flip clock for iPhone, flip clock for iPad, full screen cloc
 | Access | Seven-day trial for new users, then a one-time Pro purchase |
 | Account | Not required |
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/zenflip-1.jpg" alt="ZenFlip app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">ZenFlip app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/zenflip-2.jpg" alt="Another ZenFlip app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of ZenFlip</figcaption></figure>
+</div>
+
 ## What does ZenFlip do?
 
 ZenFlip turns your screen into a full-screen time display. Its focus is the clock itself: prominent digits, a classic flipping motion, and a simple interface that is easy to read at a glance. Place an iPhone beside your keyboard while working, or set an iPad on a stand where you can see the time from across the room.

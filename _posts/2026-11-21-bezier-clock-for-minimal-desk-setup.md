@@ -15,6 +15,11 @@ keywords: "Bezier Clock, aesthetic desk clock app, analog clock for iPad, minima
 
 ![Bezier Clock app icon](/assets/img/bezierclock.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/bezier-1.jpg" alt="Bezier Clock app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Bezier Clock app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/bezier-2.jpg" alt="Another Bezier Clock app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of Bezier Clock</figcaption></figure>
+</div>
+
 ## The design idea behind the clock
 
 Traditional analog clocks separate their hands. Bezier Clock visually links them. As the hands move, the connecting curves change with them. You can still read an analog clock, but you also notice the evolving shape. This is the app's clearest advantage for anyone who values visual design in a desk setup.

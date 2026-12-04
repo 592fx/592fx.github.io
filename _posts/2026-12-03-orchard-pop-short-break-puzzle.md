@@ -15,6 +15,11 @@ keywords: "casual puzzle game for short breaks, offline fruit matching game, Orc
 
 ![Orchard Pop app icon](/assets/img/orchardpop.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/orchard-1.jpg" alt="Orchard Pop app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Orchard Pop app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/orchard-2.jpg" alt="Another Orchard Pop app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of Orchard Pop</figcaption></figure>
+</div>
+
 ## Easy to learn, rewarding to plan
 
 The first action is obvious: choose a fruit and tap. The interesting part is looking one or two moves ahead. If you drop a piece between two potential partners, they cannot clear as a pair. A good move makes space for the next match; a rushed one can fill the basket.

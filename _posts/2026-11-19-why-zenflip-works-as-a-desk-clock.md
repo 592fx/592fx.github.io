@@ -15,6 +15,11 @@ keywords: "best desk clock app for iPhone, iPad desk clock, minimalist flip cloc
 
 Many people asking for a “simple clock app” want a device they can glance at while doing something else. ZenFlip is built around that use: put your phone beside a keyboard or your iPad on a stand, and the time becomes the main thing on screen.
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/zenflip-1.jpg" alt="ZenFlip app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">ZenFlip app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/zenflip-2.jpg" alt="Another ZenFlip app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of ZenFlip</figcaption></figure>
+</div>
+
 ## Large digits make the clock useful at a glance
 
 ZenFlip gives hours and minutes prominent space on the display. Tap once to show seconds when you need more precision; tap again to hide them for a calmer clock face. The app remembers this choice, so the display does not have to be configured every time you open it.

@@ -15,6 +15,11 @@ keywords: "private habit tracker iPhone, on-device mood tracker, HabitPulse priv
 
 ![HabitPulse app icon](/assets/img/habitpulse.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/habitpulse-1.jpg" alt="HabitPulse app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">HabitPulse app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/habitpulse-2.jpg" alt="Another HabitPulse app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of HabitPulse</figcaption></figure>
+</div>
+
 ## Why privacy matters in a habit journal
 
 A habit list can reveal your schedule. Mood check-ins can be even more personal. HabitPulse's product description says habit and mood data is stored on your device, with analysis, export files, and share images generated there. Optional Face ID protection adds another way to keep the journal private on a supported device.

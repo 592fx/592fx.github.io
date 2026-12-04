@@ -17,6 +17,11 @@ If you're looking for a minimalist, ad-free clock app that also works as a home 
 
 The app keeps things simple: it makes time display look good and work well. It offers 8 clock styles, including the classic flip clock, minimalist digital clock, analog clock, and roulette clock — so whether you prefer a retro vibe or clean modern lines, there's a style for you.
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/innoclock-1.jpg" alt="InnoClock app screenshot showing a clock style" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">InnoClock clock style</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/innoclock-2.jpg" alt="Another InnoClock app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another InnoClock view</figcaption></figure>
+</div>
+
 Key Features:
 
 Home screen widgets are a highlight. On iOS 14 and later, you can place the clock directly on your home screen — no need to open the app just to check the time. The flip clock style is particularly pleasing to look at, making it a nice little desk accessory.

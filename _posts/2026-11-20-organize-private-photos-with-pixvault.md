@@ -15,6 +15,11 @@ keywords: "organize private photos iPhone, hide videos on iPhone, PixVault photo
 
 ![PixVault app icon](/assets/img/pixvault.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/pixvault-1.jpg" alt="PixVault app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">PixVault app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/pixvault-2.jpg" alt="Another PixVault app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of PixVault</figcaption></figure>
+</div>
+
 ## Decide what belongs outside your everyday gallery
 
 Your camera roll may contain personal memories, work reference images, and videos you would rather keep separate. PixVault gives those files a dedicated grid view. Start by choosing a small set of media to import, then check that it appears in the vault before changing anything in your main photo library.

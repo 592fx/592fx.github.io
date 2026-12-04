@@ -15,6 +15,11 @@ keywords: "Orchard Pop, fruit matching puzzle game, offline puzzle game for iPho
 
 ![Orchard Pop app icon](/assets/img/orchardpop.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/orchard-1.jpg" alt="Orchard Pop app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Orchard Pop app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/orchard-2.jpg" alt="Another Orchard Pop app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of Orchard Pop</figcaption></figure>
+</div>
+
 ## How does Orchard Pop work?
 
 Your aim is to clear the entire pile. Look at the fruit available, decide which piece to drop next, and leave room for a matching neighbor. A pair that seems obvious can become awkward if another fruit separates the two pieces in the basket. This small rule gives the game its strategy: you are planning for the next few moves, not merely tapping identical pictures.

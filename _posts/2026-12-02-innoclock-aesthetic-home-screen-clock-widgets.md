@@ -15,6 +15,11 @@ keywords: "aesthetic clock widget iPhone, iPhone home screen clock widget, InnoC
 
 ![InnoClock app icon](/assets/img/innoclock.png)
 
+<div class="app-screenshot-gallery" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin:1.5rem 0">
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/innoclock-1.jpg" alt="InnoClock app screenshot showing its interface" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">InnoClock app interface</figcaption></figure>
+  <figure style="flex:1 1 220px;max-width:320px;margin:0"><img src="/assets/img/app-screenshots/innoclock-2.jpg" alt="Another InnoClock app screenshot" loading="lazy" style="width:100%;height:auto;border-radius:16px" /><figcaption style="font-size:.85rem;color:#667;line-height:1.5;margin-top:.4rem">Another view of InnoClock</figcaption></figure>
+</div>
+
 ## Why choose a clock widget?
 
 A home-screen widget makes the time part of your everyday layout. InnoClock offers multiple widget sizes and styles, which lets you choose a small accent or a more prominent clock face. A minimalist digital style works well when readability comes first; a flip clock adds retro character; an analog face gives a more traditional feel.
