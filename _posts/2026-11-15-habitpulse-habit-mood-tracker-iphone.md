@@ -3,6 +3,7 @@ layout: post
 title: "HabitPulse: A Private Habit and Mood Tracker for iPhone"
 author: huhansome
 date: 2026-11-15 10:00:00 +0800
+permalink: /2026-11-15-habitpulse-habit-mood-tracker-iphone/
 categories: ['Apps']
 tags: [Apps, Habits, Mood Tracking, iPhone]
 description: "Track habits and moods together with HabitPulse, an iPhone app with reminders, streaks, progress charts, and private on-device insights."

@@ -3,6 +3,7 @@ layout: post
 title: "How to Plan Better Fruit Matches in Orchard Pop"
 author: huhansome
 date: 2026-12-07 10:00:00 +0800
+permalink: /2026-12-07-orchard-pop-how-to-plan-fruit-matches/
 categories: ['Apps']
 tags: [Apps, Puzzle Games, Fruit Matching, iPhone]
 description: "Learn Orchard Pop's core fruit matching rule, why the four-slot basket matters, and how sideways levels change each puzzle decision."

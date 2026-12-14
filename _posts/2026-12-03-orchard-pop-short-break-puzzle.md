@@ -3,6 +3,7 @@ layout: post
 title: "A Puzzle for Short Breaks: Why Orchard Pop Makes Every Move Count"
 author: huhansome
 date: 2026-12-03 15:00:00 +0800
+permalink: /2026-12-03-orchard-pop-short-break-puzzle/
 categories: ['Apps']
 tags: [Apps, Puzzle Games, Casual Games, iPhone]
 description: "Orchard Pop combines simple fruit matching with a limited basket, fresh layouts, and offline play for a thoughtful mobile puzzle break."

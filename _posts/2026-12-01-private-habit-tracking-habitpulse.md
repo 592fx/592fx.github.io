@@ -3,6 +3,7 @@ layout: post
 title: "Private Habit Tracking on iPhone: What HabitPulse Keeps on Your Device"
 author: huhansome
 date: 2026-12-01 10:00:00 +0800
+permalink: /2026-12-01-private-habit-tracking-habitpulse/
 categories: ['Apps']
 tags: [Apps, Habit Tracker, Privacy, iPhone]
 description: "HabitPulse combines habits, mood check-ins, and progress insights while storing your records and generating analysis on your iPhone."

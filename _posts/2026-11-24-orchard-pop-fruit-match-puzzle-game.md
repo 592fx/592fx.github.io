@@ -3,6 +3,7 @@ layout: post
 title: "Orchard Pop: A Fruit Matching Puzzle Game Where Every Drop Matters"
 author: huhansome
 date: 2026-11-24 10:00:00 +0800
+permalink: /2026-11-24-orchard-pop-fruit-match-puzzle-game/
 categories: ['Apps']
 tags: [Apps, Puzzle Games, Fruit Matching, iPhone]
 description: "Discover Orchard Pop, an offline fruit matching puzzle where fruit falls into a basket and matching pairs disappear only when they land side by side."

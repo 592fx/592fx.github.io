@@ -3,6 +3,7 @@ layout: post
 title: "Can a Habit Tracker Help You Understand Your Mood? HabitPulse Explained"
 author: huhansome
 date: 2026-11-18 10:00:00 +0800
+permalink: /2026-11-18-habitpulse-mood-habit-patterns/
 categories: ['Apps']
 tags: [Apps, Habit Tracker, Mood Journal, iPhone]
 description: "HabitPulse lets you log routines and mood together, then review trends and descriptive patterns on your iPhone without claiming cause and effect."

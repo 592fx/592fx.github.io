@@ -3,6 +3,7 @@ layout: post
 title: "Keep Private Videos Organized on iPhone With PixVault"
 author: huhansome
 date: 2026-11-16 10:00:00 +0800
+permalink: /2026-11-16-pixvault-private-video-vault-iphone/
 categories: ['Apps']
 tags: [Apps, Video Vault, Privacy, iPhone]
 description: "PixVault gives selected iPhone videos and photos a local private space with biometric or passcode access, batch management, and video playback."

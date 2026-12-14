@@ -3,6 +3,7 @@ layout: post
 title: InnoClock Review - Minimalist, Ad-Free Clock App with Widgets and Flip Clock for iOS
 author: huhansome
 date: 2026-08-26 14:30:00 +0800
+permalink: /2026-08-26-innoclock/
 categories: ['Apps']
 tags: [Apps]
 pin: true

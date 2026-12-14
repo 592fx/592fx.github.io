@@ -3,6 +3,7 @@ layout: post
 title: "Looking for an Offline Fruit Puzzle? Try Orchard Pop"
 author: huhansome
 date: 2026-11-30 10:00:00 +0800
+permalink: /2026-11-30-offline-fruit-puzzle-orchard-pop/
 categories: ['Apps']
 tags: [Apps, Offline Games, Puzzle Games, iPhone]
 description: "Orchard Pop is an offline fruit puzzle with a simple tap-to-drop rule, limited basket space, and matching pairs that disappear only when adjacent."

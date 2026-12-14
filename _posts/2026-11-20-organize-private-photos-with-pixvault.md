@@ -3,6 +3,7 @@ layout: post
 title: "How to Organize Private Photos and Videos on iPhone With PixVault"
 author: huhansome
 date: 2026-11-20 10:00:00 +0800
+permalink: /2026-11-20-organize-private-photos-with-pixvault/
 categories: ['Apps']
 tags: [Apps, Photo Organization, Privacy, iPhone]
 description: "Use PixVault to keep selected iPhone photos and videos in a locally stored private space with biometric or passcode access and batch organization."

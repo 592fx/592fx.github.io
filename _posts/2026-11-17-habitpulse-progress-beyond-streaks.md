@@ -3,6 +3,7 @@ layout: post
 title: "Beyond Streaks: See Your Habit Progress With HabitPulse"
 author: huhansome
 date: 2026-11-17 10:00:00 +0800
+permalink: /2026-11-17-habitpulse-progress-beyond-streaks/
 categories: ['Apps']
 tags: [Apps, Habit Tracking, Progress, iPhone]
 description: "HabitPulse helps iPhone users review routines through completion history, weekly statistics, calendar heatmaps, mood entries, and private on-device insights."

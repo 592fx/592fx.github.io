@@ -3,6 +3,7 @@ layout: post
 title: "A Simple Study Desk Clock for iPhone and iPad: ZenFlip"
 author: huhansome
 date: 2026-11-14 10:00:00 +0800
+permalink: /2026-11-14-zenflip-study-desk-clock/
 categories: ['Apps']
 tags: [Apps, Study Desk, Flip Clock, iPhone, iPad]
 description: "ZenFlip gives an iPhone or iPad a full-screen flip clock with large digits, optional seconds, and light or dark themes for a study desk."

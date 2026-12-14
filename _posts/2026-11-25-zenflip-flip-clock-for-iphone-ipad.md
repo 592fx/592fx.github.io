@@ -3,6 +3,7 @@ layout: post
 title: "ZenFlip: A Minimalist Full-Screen Flip Clock for iPhone and iPad"
 author: huhansome
 date: 2026-11-25 10:00:00 +0800
+permalink: /2026-11-25-zenflip-flip-clock-for-iphone-ipad/
 categories: ['Apps']
 tags: [Apps, Flip Clock, iPhone, iPad]
 description: "ZenFlip is a full-screen flip clock for iPhone and iPad with large digits, optional seconds, light and dark themes, and a seven-day trial."

@@ -3,6 +3,7 @@ layout: post
 title: "Turn a Spare iPhone or iPad Into a Flip Clock With ZenFlip"
 author: huhansome
 date: 2026-11-27 10:00:00 +0800
+permalink: /2026-11-27-turn-a-spare-iphone-into-a-flip-clock/
 categories: ['Apps']
 tags: [Apps, Flip Clock, Desk Setup, iPhone, iPad]
 description: "Use ZenFlip to give a compatible spare iPhone or iPad a new role as a full-screen desk or bedside flip clock. Learn what the app does and how to set it up."

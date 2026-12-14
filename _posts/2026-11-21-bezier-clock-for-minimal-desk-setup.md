@@ -3,6 +3,7 @@ layout: post
 title: "A More Beautiful Desk Clock: How Bezier Clock Uses Curves to Show Time"
 author: huhansome
 date: 2026-11-21 10:00:00 +0800
+permalink: /2026-11-21-bezier-clock-for-minimal-desk-setup/
 categories: ['Apps']
 tags: [Apps, Analog Clock, Desk Setup, iPhone, iPad]
 description: "Bezier Clock turns an iPhone or iPad into a full-screen analog desk clock, using flowing curves and a simple light or dark display."

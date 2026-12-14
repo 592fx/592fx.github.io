@@ -3,6 +3,7 @@ layout: post
 title: "How to Build a Small Daily Routine With HabitPulse"
 author: huhansome
 date: 2026-11-28 10:00:00 +0800
+permalink: /2026-11-28-simple-habit-tracker-with-mood-journal/
 categories: ['Apps']
 tags: [Apps, Habit Tracker, Mood Journal, iPhone]
 description: "A practical guide to starting a small routine with HabitPulse, an iPhone habit tracker with mood check-ins, reminders, streaks, and private progress insights."

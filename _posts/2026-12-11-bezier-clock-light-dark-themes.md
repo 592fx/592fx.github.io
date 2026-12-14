@@ -3,6 +3,7 @@ layout: post
 title: "One Analog Clock, Two Moods: Bezier Clock for Bright and Dark Spaces"
 author: huhansome
 date: 2026-12-11 10:00:00 +0800
+permalink: /2026-12-11-bezier-clock-light-dark-themes/
 categories: ['Apps']
 tags: [Apps, Analog Clock, Desk Clock, iPhone, iPad]
 description: "See how Bezier Clock's light and dark themes, full-screen layout, and flowing hand connections fit different iPhone and iPad desk setups."

@@ -3,6 +3,7 @@ layout: post
 title: "A Simple Bedside Clock for iPhone and iPad: Set Up ZenFlip"
 author: huhansome
 date: 2026-12-05 10:00:00 +0800
+permalink: /2026-12-05-zenflip-bedside-clock-iphone-ipad/
 categories: ['Apps']
 tags: [Apps, Bedside Clock, Flip Clock, iPhone, iPad]
 description: "Set up ZenFlip as a bedside flip clock with large digits, a dark theme, optional seconds, and a full-screen layout on iPhone or iPad."

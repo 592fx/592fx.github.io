@@ -3,6 +3,7 @@ layout: post
 title: "Analog or Digital Desk Clock? Why Bezier Clock Takes a Different Approach"
 author: huhansome
 date: 2026-12-03 10:00:00 +0800
+permalink: /2026-12-03-bezier-clock-analog-vs-digital-desk-clock/
 categories: ['Apps']
 tags: [Apps, Analog Clock, Desk Setup, iPhone, iPad]
 description: "Compare analog and digital desk clock experiences, and see how Bezier Clock turns an iPhone or iPad into a full-screen clock with flowing curves."

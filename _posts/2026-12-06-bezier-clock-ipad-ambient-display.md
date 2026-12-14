@@ -3,6 +3,7 @@ layout: post
 title: "Turn an iPad Into an Ambient Analog Clock With Bezier Clock"
 author: huhansome
 date: 2026-12-06 10:00:00 +0800
+permalink: /2026-12-06-bezier-clock-ipad-ambient-display/
 categories: ['Apps']
 tags: [Apps, iPad, Analog Clock, Desk Setup]
 description: "Use Bezier Clock as a full-screen iPad analog clock with flowing curves, portrait and landscape layouts, and light or dark themes."

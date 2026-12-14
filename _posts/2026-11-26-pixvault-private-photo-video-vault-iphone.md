@@ -3,6 +3,7 @@ layout: post
 title: "PixVault: A Private Photo and Video Vault for iPhone"
 author: huhansome
 date: 2026-11-26 10:00:00 +0800
+permalink: /2026-11-26-pixvault-private-photo-video-vault-iphone/
 categories: ['Apps']
 tags: [Apps, Privacy, Photo Vault, iPhone]
 description: "Keep selected photos and videos in a private iPhone vault with local storage, Face ID or passcode access, and simple media organization."

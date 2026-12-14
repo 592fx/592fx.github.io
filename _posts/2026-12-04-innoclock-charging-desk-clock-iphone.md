@@ -3,6 +3,7 @@ layout: post
 title: "Use InnoClock as an iPhone Desk Clock While Charging"
 author: huhansome
 date: 2026-12-04 10:00:00 +0800
+permalink: /2026-12-04-innoclock-charging-desk-clock-iphone/
 categories: ['Apps']
 tags: [Apps, Desk Clock, iPhone, Shortcuts]
 description: "Learn how to open InnoClock when your iPhone starts charging and choose from 20-plus clock styles for a desk display."

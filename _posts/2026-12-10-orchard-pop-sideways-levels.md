@@ -3,6 +3,7 @@ layout: post
 title: "How Orchard Pop's Sideways Levels Change the Fruit Puzzle"
 author: huhansome
 date: 2026-12-10 10:00:00 +0800
+permalink: /2026-12-10-orchard-pop-sideways-levels/
 categories: ['Apps']
 tags: [Apps, Puzzle Games, Fruit Matching, iPhone]
 description: "Explore the sideways levels in Orchard Pop, where clearing a fruit pair shifts the pile and changes which pieces fall next."

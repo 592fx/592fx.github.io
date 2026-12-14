@@ -3,6 +3,7 @@ layout: post
 title: "Bezier Clock: A Minimal Analog Desk Clock for iPhone and iPad"
 author: huhansome
 date: 2026-11-22 10:00:00 +0800
+permalink: /2026-11-22-bezier-clock-analog-desk-clock-iphone-ipad/
 categories: ['Apps']
 tags: [Apps, Analog Clock, Desk Clock, iPhone, iPad]
 description: "Discover Bezier Clock, a full-screen analog clock for iPhone and iPad with flowing curves, light and dark themes, and portrait or landscape layouts."

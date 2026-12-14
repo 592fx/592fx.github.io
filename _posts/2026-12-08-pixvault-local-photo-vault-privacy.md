@@ -3,6 +3,7 @@ layout: post
 title: "Want a Photo Vault Without Cloud Uploads? Meet PixVault"
 author: huhansome
 date: 2026-12-08 10:00:00 +0800
+permalink: /2026-12-08-pixvault-local-photo-vault-privacy/
 categories: ['Apps']
 tags: [Apps, Photo Vault, Privacy, iPhone]
 description: "PixVault keeps selected photos and videos in a local iPhone app vault, with Face ID, Touch ID, or passcode access and batch media management."
